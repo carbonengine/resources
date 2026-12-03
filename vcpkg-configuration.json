@@ -12,7 +12,8 @@
       "packages": [
         "carbon-*",
         "python3",
-        "bsdiff-drake127"
+        "bsdiff-drake127",
+        "zlib"
       ]
     }
   ]
